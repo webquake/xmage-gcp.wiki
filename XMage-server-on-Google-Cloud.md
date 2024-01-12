@@ -1,4 +1,4 @@
-Based on the [DigitalOcean Tutorial](https://github.com/goesta/docker-xmage-alpine/wiki/DigitalOcean-Tutorial) by [goesta](https://github.com/goesta), I created this little guide on how to run an xmage server on Google Cloud.
+Based on the [DigitalOcean Tutorial](https://github.com/goesta/docker-xmage-alpine/wiki/DigitalOcean-Tutorial) by [goesta](https://github.com/goesta), I created this little guide on how to run an [XMage](http://xmage.today/) server on Google Cloud.
 
 __1. Login to your Google Cloud account or sign up with free credits:__ (as of 2024, $300 for the first 90 days)
    
@@ -12,17 +12,18 @@ __2. Search for "firewall" and click "Create Firewall Rule" with the following s
 * Source IPv4 ranges: `0.0.0.0/0`
 * Specified protocols and ports: TCP > Ports: `17171,17179`
 
-__3. Go to "Compute Engine".__ (If this is a new project, you have to "enable" the API first.)
+__3. Go to "Compute Engine" and click "Create Instance" with the following settings:__ 
 
-__4. Click "Create Instance" with the following settings:__
+(If this is a new project, you might have to "enable" the API first.)
+
 * Boot disk > Operating System: "Container Optimized OS"
 * Advanced Options > Networking > Network tags: `xmage`
 
-__5. Note the external IP address.__
+__4. Note the external IP address.__
 
-__6. SSH into the newly created VM and "Authorize"__
+__5. SSH into the newly created VM and "Authorize".__
 
-__7. Replace both occurrences of "ABC.DEF.GHI.JKL" with the external IP address of your VM and then run this command:__
+__6. Replace both occurrences of "ABC.DEF.GHI.JKL" with the external IP address of your VM and then run this command:__
 
 ```
 sudo docker run --rm -it \
@@ -33,11 +34,11 @@ sudo docker run --rm -it \
     goesta/xmage-beta
 ```
 
-__8. Connect to server from an XMage client__
+__7. Connect to server from an XMage client__
 * Server name: `ABC.DEF.GHI.JKL`
 * Port: `17171`
 
-__9. Make sure to "delete" (not just "stop") the VM after use to avoid paying anything while the server is offline.__
+__8. Make sure to "delete" (not just "stop") the VM after use to avoid paying anything while the server is offline.__
 
 
 ## Troubleshooting
