@@ -1,5 +1,3 @@
-# XMage server on Google Cloud2
-
 Based on the [DigitalOcean Tutorial](https://github.com/goesta/docker-xmage-alpine/wiki/DigitalOcean-Tutorial) by [goesta](https://github.com/goesta), I created this little guide on how to run an xmage server on Google Cloud.
 
 1. Login to your Google Cloud account or sign up with free credits (as of 2024, $300 for the first 90 days):
