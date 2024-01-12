@@ -40,7 +40,7 @@ __8. Connect to server from an XMage client__
 __9. Make sure to "delete" (not just "stop") the VM after use to avoid paying anything while the server is offline.__
 
 
-## Troubleshooting:
+## Troubleshooting
 
 * Ensure that the VM has an external IP address:
 
