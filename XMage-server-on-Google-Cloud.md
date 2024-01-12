@@ -42,10 +42,10 @@ __9. Make sure to "delete" (not just "stop") the VM after use to avoid paying an
 
 ## Troubleshooting
 
-* Ensure that the VM has an external IP address:
+__Ensure that the VM has an external IP address:__
 
 Advanced Options > Networking > Network interfaces > "default" (or name of your network) > External IPv4 address > "Ephemeral"
 
-* Unable to connect from XMage client:
+__Unable to connect from XMage client:__
 
 Review the firewall setting to allow incoming traffic.
