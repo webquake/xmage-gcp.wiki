@@ -1,10 +1,10 @@
 Based on the [DigitalOcean Tutorial](https://github.com/goesta/docker-xmage-alpine/wiki/DigitalOcean-Tutorial) by [goesta](https://github.com/goesta), I created this little guide on how to run an [XMage](http://xmage.today/) server on Google Cloud.
 
-__1. Login to your Google Cloud account or sign up with free credits:__ (as of 2024, $300 for the first 90 days)
-   
+__1. Login to your Google Cloud account or sign up with free credits:__ 
+
 https://cloud.google.com/free
 
-Please note, a credit card (not a pre-paid debit card) is required.
+As of 2024, you get $300 of credits for the first 90 days. Please note, a credit card (not a pre-paid debit card) is required.
 
 __2. Search for "firewall" and click "Create Firewall Rule" with the following settings:__
 * Name: `allow-incoming-traffic`
@@ -38,7 +38,7 @@ __7. Connect to server from an XMage client__
 * Server name: `ABC.DEF.GHI.JKL`
 * Port: `17171`
 
-__8. Make sure to "delete" (not just "stop") the VM after use to avoid paying anything while the server is offline.__
+__8. Make sure to "delete" (not just "stop") the VM after use to avoid paying for storage while the server is offline.__
 
 
 ## Troubleshooting
