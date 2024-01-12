@@ -49,4 +49,4 @@ Advanced Options > Networking > Network interfaces > "default" (or name of your 
 
 __Unable to connect from XMage client:__
 
-Review the firewall setting to allow incoming traffic.
+Review the firewall settings to allow incoming traffic.
